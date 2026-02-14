@@ -1,0 +1,16 @@
+import TicketModel from "../dao/models/ticket.model.js";
+
+export default class TicketRepository {
+
+    async create(ticketData) {
+        return await TicketModel.create(ticketData);
+    }
+
+    async getById(id) {
+        return await TicketModel.findById(id);
+    }
+
+    async getAll() {
+        return await TicketModel.find();
+    }
+}
